@@ -104,6 +104,7 @@ npm start
 
   ### Espace Administrateur - Gestion des Documents
   ![Catalogue User](./Screenshots/GestionDesDocuments.png).
+</details>
 
 ---
   
