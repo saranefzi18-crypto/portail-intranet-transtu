@@ -105,7 +105,6 @@ npm start
   ### Espace Administrateur - Gestion des Documents
   ![Catalogue User](./Screenshots/GestionDesDocuments.png).
 </details>
----
   
 ## 🎓 Context académique
 Ce projet a été réalisé de manière autonome dans le cadre de mon **Stage de Perfectionnement** au sein de la **TRANSTU**.
